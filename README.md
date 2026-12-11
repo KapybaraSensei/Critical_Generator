@@ -2,7 +2,7 @@
 
 Одностраничный генератор случайных эффектов для НРИ.
 
-Онлайн-версия доступна по ссылке: https://kotyasensei.github.io/Critical_Generator/
+Онлайн-версия доступна по ссылке: https://kapybarasensei.github.io/Critical_Generator/
 
 ## Возможности
 
